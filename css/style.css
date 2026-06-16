@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Chewy&family=Kaushan+Script&family=Permanent+Marker&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Schoolbell&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Chewy&family=Kaushan+Script&family=Lora:ital,wght@0,400..700;1,400..700&family=Permanent+Marker&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Schoolbell&display=swap');
+:root{
+	--menu-hover:#cd9b33;
+	--color-general:#666;
+	--color-titulos:#000;
+	--color-contact:#22202e;
+	--color-footer:#000;
+	--color-footer-text:#CCC;
+}
+body{
+	font-size: 14px;
+}
+header{
+	background-color: #fff;
+	padding: 5px 0;
+	box-shadow: 0px 0px 5px 10px #f2f2f2;
+}
+footer #copyright{
+	background-color: #000;
+	color: #fff;
+	padding: 20px 0;
+	text-align: center;
+}
+
+#hero{
+	padding:40px 0;
+	background-color:#fff;
+	text-align:center;
+	position:relative;
+}
+
+.btn-order{
+	display: inline-block;
+	margin-top: 30px;
+	padding: 12px 45px;
+	border: 2px solid #cd9b33;
+	border-radius: 30px;
+	text-decoration: none;
+	color: #cd9b33;
+	font-weight: 700;
+	font-size: 14px;
+}
+
+.btn-order:hover{
+	background-color: #cd9b33;
+	color: #fff;
+}
+
+#hero img{
+	max-width:60%;
+	display:block;
+	margin:auto;
+}
+
+#delicieux{
+	padding:80px 0;
+	text-align:center;
+}
+
+#delicieux h2{
+	font-family:'Kaushan Script', cursive;
+	font-size:40px;
+	color:var(--color-titulos);
+	margin-bottom:10px;
+}
+
+#delicieux h4{
+	font-family:'Lora', serif;
+	color:var(--color-titulos);
+	margin-bottom:60px;
+	font-size: 15px;
+}
+
+#delicieux article img{
+	margin-bottom:15px;
+}
+
+#delicieux h3{
+	font-size:18px;
+	font-weight:700;
+	color:var(--color-titulos);
+	margin-top:15px;
+}
+
+#delicieux h5{
+	font-style:italic;
+	font-weight:bold;
+	color:var(--color-titulos);
+	margin-bottom:15px;
+}
+
+#delicieux p{
+	color:var(--color-general);
+	line-height:1.8;
+	font-size: 16px;
+}
+
+#intro{
+	padding: 10px 0;
+}
+
+#intro .quote{
+	font-size: 20px;
+	line-height: 1.8;
+	color: var(--color-titulos);
+	text-align: center;
+	margin-bottom: 20px;
+	font-weight: bold;
+}
+
+#intro h5{
+	color: #999;
+	font-size: 15px;
+	margin-bottom: 15px;
+}
+
+#intro .signature{
+	max-width: 180px;
+}
+
+#contact-info{
+	background-color: var(--color-contact);
+	color: var(--color-footer-text);
+	padding: 70px 0;
+	text-align: center;
+}
+
+.logo-contact{
+	width:180px;
+	margin-bottom:30px;
+}
+
+#contact-info h3{
+	color: #fff;
+	font-size: 22px;
+	font-weight: 700;
+	margin-bottom: 25px;
+}
+
+#contact-info p{
+	line-height: 1.8;
+	margin-bottom: 15px;
+}
+
+.social-icons{
+	list-style: none;
+	padding: 0;
+	margin-top: 25px;
+}
+
+.social-icons li{
+	display: inline-block;
+	margin: 0 5px;
+}
+
+.social-icons i{
+	width: 35px;
+	height: 35px;
+	line-height: 35px;
+	text-align: center;
+	border-radius: 50%;
+	background-color: #fff;
+	color: #333;
+}
+
+.payment{
+	margin-top: 20px;
+}
+
+.payment img{
+	height: 25px;
+	margin: 0 5px;
+}
